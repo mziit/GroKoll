@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GroKoll hjälper dig att ta hand om dina växter. Utforska växtkatalogen och hitta skötselråd för krukväxter, blommor och grönsaker.">
+  <meta name="theme-color" content="#f8f6ec">
+  <title>GroKoll – Växtskötsel i vardagen</title>
+  <link rel="icon" href="assets/brand/grokoll-mark.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="growth-times.js"></script>
+  <script defer src="da-catalog.js"></script>
+  <script defer src="care-languages.js"></script>
+  <script defer src="languages.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#innehall" data-t="skip">Hoppa till innehållet</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="index.html" data-home-link><img src="assets/brand/grokoll-mark.png" width="40" height="40" alt="">GroKoll</a>
+      <nav class="top-nav" aria-label="Huvudmeny" data-label="navigation">
+        <a href="#appen" data-t="navApp">Appen</a>
+        <a href="#katalog" data-t="navCatalog">Växtkatalog</a>
+        <a href="#skotsel" data-t="navCare">Skötselråd</a>
+      </nav>
+      <label class="language"><span data-t="language">Språk</span><select data-language aria-label="Språk">
+        <option value="sv" lang="sv">Svenska</option><option value="en" lang="en">English</option>
+        <option value="no" lang="nb">Norsk bokmål</option><option value="da" lang="da">Dansk</option><option value="fi" lang="fi">Suomi</option>
+      </select></label>
+    </div>
+  </header>
+  <main id="innehall">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title" data-t="heroTitle">Få koll på dina växter.</h1>
+          <p data-t="heroDescription">Lär känna varje växt, håll ordning på vattningen och se vad som behöver din uppmärksamhet i dag.</p>
+          <div class="hero-actions"><a class="button primary" href="#katalog" data-t="explore">Utforska växtkatalogen</a><a class="button outline" href="#appen" data-t="discover">Upptäck appen</a></div>
+          <p class="hero-platform" data-t="platforms">För Android, iPhone och iPad</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="plant-halo"></div>
+          <img class="hero-orchid" src="assets/plants/orkide.webp" alt="" decoding="async">
+          <img class="hero-monstera" src="assets/plants/monstera.webp" alt="" decoding="async" fetchpriority="high">
+          <img class="hero-tomato" src="assets/plants/tomat.webp" alt="" decoding="async">
+        </div>
+      </section>
+      <section class="section" id="appen">
+        <div class="section-heading"><h2 data-t="appTitle">En app för hela din odling</h2><p data-t="appIntro">Samla det du odlar hemma, på balkongen och ute i trädgården.</p></div>
+        <div class="features">
+          <article class="feature rose"><img src="assets/plants/saintpaulia.webp" alt="" width="150" height="150" loading="lazy"><div><h3 data-t="featurePlants">Mina växter</h3><p data-t="featurePlantsBody">Spara dina växter med egna namn och foton. Se senaste vattning och vad som behöver göras härnäst.</p></div></article>
+          <article class="feature gold"><img src="assets/plants/paprika.webp" alt="" width="150" height="150" loading="lazy"><div><h3 data-t="featureSchedule">Skötselscheman och notiser</h3><p data-t="featureScheduleBody">Samla växter i ett schema och välj när du vill få en påminnelse om jordkontroll eller näring.</p></div></article>
+          <article class="feature lilac"><img src="assets/plants/basilika.webp" alt="" width="150" height="150" loading="lazy"><div><h3 data-t="featureGuide">Anpassade skötselförslag</h3><p data-t="featureGuideBody">Få hjälp att bedöma när du ska kontrollera jorden och ungefär hur mycket vatten krukan behöver.</p></div></article>
+          <article class="feature mint"><img src="assets/plants/jordgubbe.webp" alt="" width="150" height="150" loading="lazy"><div><h3 data-t="featureWeather">Lokalt väder</h3><p data-t="featureWeatherBody">Aktivera väder för utomhusväxter i Sverige, Norge, Danmark och Finland. Prognosen hjälper appen att anpassa råden.</p></div></article>
+          <article class="feature peach"><img src="assets/plants/ampellilja.webp" alt="" width="150" height="150" loading="lazy"><div><h3 data-t="featureSync">Dina växter följer med</h3><p data-t="featureSyncBody">Använd appen som gäst eller skapa konto för att synka växter, foton och skötsel mellan dina enheter.</p></div></article>
+          <article class="feature blue"><img src="assets/plants/fredskalla.webp" alt="" width="150" height="150" loading="lazy"><div><h3 data-t="featureAds">Annonsfritt</h3><p data-t="featureAdsBody">Där köp är tillgängliga kan du ta bort annonser med ett engångsköp i appen.</p></div></article>
+        </div>
+      </section>
+      <section class="section catalog-section" id="katalog" aria-labelledby="catalog-title">
+        <div class="section-heading"><h2 id="catalog-title" data-t="catalogTitle">Hitta din växt</h2><p data-t="catalogIntro">Sök på växtens namn eller välj en kategori. Öppna en växt för jord, ljus, vattning och mer.</p></div>
+        <div class="catalog-tools">
+          <label class="search"><span data-t="search">Sök i växtkatalogen</span><input id="plant-search" type="search" placeholder="Exempel: monstera eller tomat" data-placeholder="searchPlaceholder" autocomplete="off"></label>
+          <label class="sort"><span data-t="sort">Sortera</span><select id="plant-sort"><option value="name" data-t="sortName">Namn A–Ö</option><option value="easy" data-t="sortEasy">Lättast att sköta</option></select></label>
+          <div class="filters" id="plant-filters" aria-label="Katalogkategorier" data-label="filterLabel"></div>
+        </div>
+        <p id="plant-count" class="result-line" aria-live="polite"></p>
+        <div id="plant-grid" class="plant-grid"></div>
+        <button id="more-plants" class="button outline more" type="button" hidden data-t="more">Visa fler växter</button>
+        <noscript><p>Aktivera JavaScript för att söka och bläddra i växtkatalogen.</p></noscript>
+      </section>
+      <section class="section care-section" id="skotsel">
+        <div class="section-heading"><h2 data-t="careTitle">Små vanor som hjälper växterna</h2><p data-t="careIntro">Utgå från just din växt, kruka och odlingsplats.</p></div>
+        <div class="care-grid">
+          <article><span aria-hidden="true">☀</span><h3 data-t="careLight">Börja med ljuset</h3><p data-t="careLightBody">Jämför växtens ljusbehov med platsen där den står. Flytta den gradvis när ljuset förändras med årstiden.</p></article>
+          <article><span aria-hidden="true">◒</span><h3 data-t="careWater">Känn på jorden</h3><p data-t="careWaterBody">Använd påminnelsen för att kontrollera jorden. Vänta om den fortfarande är fuktigare än växten föredrar.</p></article>
+          <article><span aria-hidden="true">❋</span><h3 data-t="careFeed">Ge näring efter behov</h3><p data-t="careFeedBody">Följ växtens råd och doseringen på flaskan. I appen kan du ange etikettens dos för att räkna på din vattenmängd.</p></article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner">
+    <a class="brand" href="index.html" data-home-link><img src="assets/brand/grokoll-mark.png" width="34" height="34" alt="">GroKoll</a>
+    <a href="integritypolicy.html" data-policy-link data-t="privacy">Integritetspolicy</a>
+  </div></footer>
+  <dialog id="plant-details" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-actions"><button class="close" value="close" data-label="close" aria-label="Stäng">×</button></form>
+    <div id="plant-detail-content"></div>
+  </dialog>
+</body>
+</html>
